@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quadro Kanban</title>
+  <link rel="stylesheet" href="kanban.css">
+</head>
+<body>
+  <header>
+    <h1>Meu Quadro Kanban</h1>
+    <div class="add-task">
+      <input type="text" id="task-input" placeholder="Digite uma nova tarefa...">
+      <div class="date-field">
+        <label for="start-date">Início:</label>
+        <input type="date" id="start-date">
+      </div>
+      <div class="date-field">
+        <label for="end-date">Fim:</label>
+        <input type="date" id="end-date">
+      </div>
+      <button id="add-btn">Adicionar</button>
+    </div>
+  </header>
+
+  <main class="board">
+    <div class="column" id="todo">
+      <h2>A Fazer</h2>
+      <div class="task-list"></div>
+    </div>
+
+    <div class="column" id="in-progress">
+      <h2>Em Progresso</h2>
+      <div class="task-list"></div>
+    </div>
+
+    <div class="column" id="done">
+      <h2>Concluído</h2>
+      <div class="task-list"></div>
+    </div>
+  </main>
+
+  <span class="status-processo">EM ANDAMENTO</span>
+  <script src="kanban.js"></script>
+</body>
+</html>
